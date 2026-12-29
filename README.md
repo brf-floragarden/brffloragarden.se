@@ -6,7 +6,7 @@ i styrelsen ska kunna uppdatera den**, utan att kunna programmera.
 ## Vanliga uppdateringar – så gör du
 
 Logga in på redigeringsverktyget **Pages CMS**: <https://app.pagescms.org>
-(logga in med GitHub → *Continue with Google* → `styrelsen@brffloragarden.se`,
+(logga in med GitHub → *Continue with Google* → `brffloragarden@gmail.com`,
 se *Konton* nedan). Där finns allt i menyn
 till vänster. När du klickar **Spara** publiceras ändringen automatiskt på
 hemsidan inom ett par minuter.
@@ -31,8 +31,13 @@ hemsidan inom ett par minuter.
 
 ## Konton – allt går via föreningens Google-konto
 
-> **Har du tillgång till Google-kontot `styrelsen@brffloragarden.se` har du
-> tillgång till allt.**
+> **Har du tillgång till föreningens Google-konto, `brffloragarden@gmail.com`,
+> har du tillgång till allt.**
+
+Kontot har två adresser: `brffloragarden@gmail.com` är huvudadressen och
+`styrelsen@brffloragarden.se` är en alternativ adress. Det är samma konto och
+samma lösenord. Hamnar du på "Sign up for GitHub" när du loggar in med Google:
+skapa inget nytt konto, utan logga in med användarnamnet `brf-floragarden`.
 
 Alla tjänster nedan är registrerade på `styrelsen@brffloragarden.se`, och man
 loggar in med **"Logga in med Google" / "Continue with Google"** där det finns.
@@ -41,7 +46,7 @@ Det finns alltså bara ett lösenord att hålla reda på – Google-kontots – 
 
 | Del | Tjänst | Logga in | Vad den gör |
 |---|---|---|---|
-| E-post och inloggning | Google | `styrelsen@brffloragarden.se` | Nyckeln till allt nedan. |
+| E-post och inloggning | Google | `brffloragarden@gmail.com` (eller `styrelsen@brffloragarden.se`) | Nyckeln till allt nedan. |
 | Koden och innehållet | GitHub, kontot **brf-floragarden** | Continue with Google | Alla filer och all historik (repot `brf-floragarden/brffloragarden.se`). |
 | Redigering | Pages CMS | Logga in med GitHub (ovan) | Formulär för att ändra innehållet. |
 | Publicering | GitHub Pages | Ingår i GitHub-kontot | Bygger och visar sidan på brffloragarden.se, gratis, automatiskt vid varje sparad ändring. |
